@@ -7,7 +7,9 @@ authors = [
     { name = "abdulrahimham", email = "amham@ucsd.edu" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "requests>=2.34.2",
+]
 
 [project.scripts]
 alphamissense-holdup = "alphamissense_holdup:main"
